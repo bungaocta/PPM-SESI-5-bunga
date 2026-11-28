@@ -143,6 +143,3 @@ Untuk emulator atau HP, jalankan `flutter devices` lalu `flutter run -d <id-pera
 <img width="1920" height="1080" alt="Screenshot 2026-11-28 101221" src="https://github.com/user-attachments/assets/b341e98d-ec9c-41eb-a8a4-524e3422a724" />
 <img width="1920" height="1080" alt="Screenshot 2026-11-28 101251" src="https://github.com/user-attachments/assets/3b230e03-ac81-4124-99e6-67843fa38668" />
 
-| Widget tree | Properti Row | Flex explorer |
-|---|---|---|
-| ![Widget tree](screenshots/11-inspector-widget-tree.jpg) | ![Properti Row](screenshots/12-inspector-row.jpg) | ![Flex explorer](screenshots/13-inspector-flex-explorer.jpg) |
