@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot 2026-11-28 095040" src="https://github.com/user-attachments/assets/99787e0c-e410-4faa-9bac-3e2b4872c903" /># NusaEvent Hub
+# NusaEvent Hub
 
 Aplikasi Flutter untuk menampilkan daftar seminar dan workshop, galeri poster, denah venue, serta pendaftaran dan pembatalan tiket. Dibuat sebagai **Tugas 05 (Sesi 5)** mata kuliah dengan kode **IF31033**.
 
